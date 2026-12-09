@@ -1,0 +1,24 @@
+SPECTRAL DISSECTOR — NOTICE
+Copyright (C) 2025–2026 曹浩轩 (Cao Haoxuan), 闫开 (Yan Kai)
+
+License: GNU General Public License v3.0 or later (GPL-3.0-or-later).
+Full license text and terms: see LICENSE.txt.
+
+Corresponding source:
+  https://github.com/Xiehuo0624/SpectralDissector-M4L
+  (if the repository URL changes, the current public URL prevails)
+
+Trademarks and naming:
+  "Spectral Dissector", "泻火", "Xiehuo" and the project logo are names and marks of the
+  authors. The GPL does not grant trademark rights. Modified builds may use the GPL code,
+  but must not use the original names/logo in a way that impersonates the official release
+  or implies endorsement by the authors.
+
+Prior builds:
+  Copies of builds distributed before the open-source release (≤ 26.11.08) remain governed
+  by the terms they were distributed with. This source release and later versions are
+  licensed under GPL-3.0-or-later.
+
+Your works:
+  Music, sounds and other works you create with this device remain entirely yours; the
+  authors claim no rights in them.

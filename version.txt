@@ -1,0 +1,38 @@
+SPECTRAL DISSECTOR — device build
+=================================
+构建 / Build    : 2026-11-08 候选
+设备 / Device   : Spectral Dissector.amxd
+MD5             : 5e1a161e7ce35aa9a4273f68f53ecb87
+大小 / Size     : 1,104,550 bytes
+保存环境 / Max  : 9.1.5 (x64)     实测加载环境: Live 12.3.7 (内置 Max 9.0.10)
+Live 参数       : 41（Cepstrum 之后追加 Relative）
+内嵌 patcher    : 10（fft2 / prams / UI / band1route / scope / versioncheck /
+                  router_h / router_std / Routing_x9 / RouteValidLomId_x）
+内嵌脚本        : 5 个 jsui .js
+
+本构建包含（26.11.08 起：Band Sharp）
+  0a. Focus → Band Sharp（分带陡度 1–10，默认 6）；门斜率固定 1.0
+  0b. 26.11.07 的 Stability 旋钮（100–600 ms）与 Rise/Fall 固定 1/1
+  0. Rise / Fall 旋钮删除、机制固定 1/1（实测 1–4 完全等价，0 明显更差）
+  0b. Rise 槽位 → Stability：分带输入平滑的释放时间 100–600 ms（默认 300）
+  0c. Threshold 默认 −3（Relative 开时是梯子 trim）
+  0d. 分带输入一阶平滑：band 不再逐帧抖（主带切换 −30%）
+  1. 包内设备/文件改名 Spectral Dissector.amxd（主 patcher 标题与 fnam 同步）
+  2. Cepstrum 总开关（设备面板 Denoise 标题右侧，默认「关」）
+  3. Detail 旋钮末端奇点修复（detail = 1.0 不再是 env ≡ 1）
+  4. 倒谱支路 1/N 归一化显式化（NORM 级）
+  5. 依赖缓存中的绝对 Windows 路径已清除
+
+行为提示
+  · 开关关（默认）：band9 / Residual 输出恒为 0，band 1–8 拿走全部谐波能量
+  · 开关开：恢复倒谱包络门，被拦下的残余从 band9 输出
+  · 设备上报延迟 4032 samples（= 4096 − 64），干路与 10 路 band 同延迟同相位
+
+候选 / Candidate
+----------------
+· 26.11.04 候选（未发布）：
+  1) 设备/文件改名 Spectral Dissector.amxd，主 patcher 标题与容器 fnam 同步；
+  2) 悬空参数 live.toggle 改名 Unused (legacy)，参数索引不变；
+  3) Cepstrum 关断加 10 ms 交叉淡化，避免 gate 直接跳 1 的 click；
+  4) 26.11.03 的 lifter 低通 / deno_th 短路移除 / 死 fftchange 清理保留。
+  详见 CHANGELOG_26.11.04.md。

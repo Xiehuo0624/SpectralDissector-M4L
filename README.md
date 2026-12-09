@@ -7,6 +7,11 @@ Build **26.11.08** · `.amxd` MD5 `5e1a161e7ce35aa9a4273f68f53ecb87` (1,104,550 
 
 > 这是一个 Max for Live 的 10 段频谱分离器；本仓库是设备本体 + 可读源码（GPL-3.0-or-later）。
 
+> **Status / 状态：** this repository is the M4L device build **26.11.08**. Its algorithm/structure is
+> **older than the current VCV Rack port (2.9.0)** — the two are not algorithm-identical. A new `.amxd`
+> aligned with the latest algorithm is **still in progress and not yet released**.
+> 本构建（26.11.08）的算法结构落后于 VCV 插件 2.9.0；与最新算法对齐的新 `.amxd` 仍在制作中，尚未完成。
+
 ## Requirements
 
 - **Max for Live** (tested in Live 12.3.7 with bundled Max 9.0.10; saved from Max 9.1.5 x64).

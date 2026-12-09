@@ -19,6 +19,13 @@ A work co-created by Cao Haoxuan (algorithm and architecture) and Yan Kai
   不含第三方外部对象。
 · 设备为单文件：Live 实际加载的是 .amxd 内嵌的全部 patcher 与脚本；本包不附带单独的源码副本。
 
+状态 / Status
+------------
+· 本构建（26.11.08）的算法结构落后于 VCV Rack 插件 2.9.0（两者并非算法/功能完全同步）。
+· 与最新算法对齐的新 .amxd 仍在制作中，尚未完成/发布。
+The algorithm/structure of this build (26.11.08) lags behind the current VCV Rack port (2.9.0);
+a new .amxd aligned with the latest algorithm is still in progress and not yet released.
+
 许可
 ----
 本设备为自由软件，采用 GNU General Public License 第 3 版或更新版本
